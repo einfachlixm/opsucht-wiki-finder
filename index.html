@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Durchsuche das OPSUCHT Wiki schnell und kostenlos.">
+  <title>OPSUCHT Wiki Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="OPSUCHT Wiki Finder Startseite">
+        <span class="brand-mark">O</span><span>OPSUCHT <b>WIKI FINDER</b></span>
+      </a>
+      <a class="wiki-link" href="https://wiki.opsucht.net/" target="_blank" rel="noopener">Original-Wiki ↗</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="live-dot"></span> COMMUNITY WIKI SEARCH</div>
+        <h1>Wissen finden.<br><span>Schneller spielen.</span></h1>
+        <p>Durchsuche das gesamte öffentlich erreichbare OPSUCHT-Wiki – von Regeln bis zu Features.</p>
+
+        <div class="search-panel">
+          <div class="search-row">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="query" type="search" autocomplete="off" placeholder="Suchbegriff oder Paragraph eingeben …" aria-label="Suchbegriff">
+            <button id="clear" class="clear" type="button" aria-label="Suche leeren">×</button>
+            <button id="searchButton" class="search-button" type="button">Suchen <span>→</span></button>
+          </div>
+          <div class="search-meta">
+            <span id="status">Suchindex wird geladen …</span>
+            <span>z. B. <button class="example" data-query="Griefing">Griefing</button> · <button class="example" data-query="§5.4.2">§5.4.2</button> · <button class="example" data-query="Spawner">Spawner</button></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content">
+        <div class="toolbar">
+          <div>
+            <div class="section-label">WIKI-DATENBANK</div>
+            <h2>Suchergebnisse <span id="resultCount" class="count">0</span></h2>
+          </div>
+          <select id="category" aria-label="Kategorie filtern">
+            <option value="Alle">Alle Bereiche</option>
+            <option>Regelwerk</option><option>Welten</option><option>Jobs</option>
+            <option>Wirtschaft</option><option>Community</option><option>Features</option>
+            <option>Shop</option><option>Wiki</option>
+          </select>
+        </div>
+        <div id="results" class="results">
+          <div class="empty"><div class="empty-icon">⌕</div><b>Suche wird vorbereitet</b><p>Der Suchindex wird geladen. Bitte einen Moment warten.</p></div>
+        </div>
+        <div id="pagination" class="pagination"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">OPSUCHT <span>WIKI FINDER</span></div>
+      <p>Ein unabhängiges Fanprojekt. Nicht offiziell von OPSUCHT. Maßgeblich sind immer die Originalartikel.</p>
+      <a href="https://wiki.opsucht.net/" target="_blank" rel="noopener">wiki.opsucht.net ↗</a>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
